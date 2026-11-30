@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29T03:19:56.577757+00:00",
- "updated_bj": "2026-11-29 11:19",
+ "updated_utc": "2026-11-30T03:45:32.347428+00:00",
+ "updated_bj": "2026-11-30 11:45",
  "items": [
   {
    "symbol": "RDDT",
@@ -62,7 +62,7 @@
     "eps": 7.23,
     "est": 7.21,
     "surprise": 0.2,
-    "recent": true
+    "recent": false
    }
   },
   {
