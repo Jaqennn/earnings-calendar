@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02T17:53:38.908884+00:00",
- "updated_bj": "2026-12-03 01:53",
+ "updated_utc": "2026-12-03T21:51:44.048254+00:00",
+ "updated_bj": "2026-12-04 05:51",
  "items": [
   {
    "symbol": "RDDT",
@@ -33,7 +33,7 @@
     "local_date": "2027-02-24",
     "session": "美股盘后",
     "confirmed": false,
-    "eps_est": 4.71
+    "eps_est": 3.78
    },
    "last": {
     "utc": "2026-12-02T11:00:00+00:00",
@@ -236,7 +236,7 @@
     "local_date": "2027-02-04",
     "session": "美股盘后",
     "confirmed": false,
-    "eps_est": 2.39
+    "eps_est": 2.4
    },
    "last": {
     "utc": "2026-10-29T20:00:00+00:00",
