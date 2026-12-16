@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15T16:17:09.205544+00:00",
- "updated_bj": "2026-12-16 00:17",
+ "updated_utc": "2026-12-16T09:59:07.959611+00:00",
+ "updated_bj": "2026-12-16 17:59",
  "items": [
   {
    "symbol": "RDDT",
@@ -90,14 +90,7 @@
    "symbol": "BNC",
    "name": "BNB Standard",
    "group": "持仓",
-   "next": {
-    "utc": "2026-12-15T21:00:00+00:00",
-    "bj": "2026-12-16 05:00",
-    "local_date": "2026-12-15",
-    "session": "美股盘后",
-    "confirmed": false,
-    "eps_est": null
-   },
+   "next": null,
    "last": null
   },
   {
@@ -110,7 +103,7 @@
     "local_date": "2027-02-09",
     "session": "美股盘后",
     "confirmed": false,
-    "eps_est": 0.46
+    "eps_est": 0.47
    },
    "last": {
     "utc": "2026-11-05T21:00:00+00:00",
@@ -299,7 +292,7 @@
     "local_date": "2027-01-27",
     "session": "美股盘后",
     "confirmed": false,
-    "eps_est": 0.5
+    "eps_est": 0.51
    },
    "last": {
     "utc": "2026-10-21T20:00:00+00:00",
